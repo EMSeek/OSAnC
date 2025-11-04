@@ -8,14 +8,14 @@ OffSec Arts n Crafts
 
 ## Supplies
 Things you might need
-[ ] Hot glue gun
-[ ] Popcicle sticks
-[ ] Wire coat hangers
-[ ] Wire cutters
-[ ] Pliers
-[ ] Magnets
-[ ] Tape
-[ ] Wire
-[ ] String
-[ ] ???
-[ ] Office supplies or other consumables found in the office
+- [ ] Hot glue gun
+- [ ] Popcicle sticks
+- [ ] Wire coat hangers
+- [ ] Wire cutters
+- [ ] Pliers
+- [ ] Magnets
+- [ ] Tape
+- [ ] Wire
+- [ ] String
+- [ ] ???
+- [ ] Office supplies or other consumables found in the office
