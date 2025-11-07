@@ -1,5 +1,14 @@
-# OSAnC
-OffSec Arts n Crafts
+# OffSec Arts n Crafts (OSAnC)
+In our office, this is an annual event where the team tackles one or more physical security challenges using improvised solutions. This lets the team to come together to get creative and have some fun. We set aside 2 hours, spending most of the time crafting solutions and then collectively attempting the challenges. We take photos of the doors/locks/barriers and then draw a subset for the team to attempt. The solutions can be done individually or collaboratively.
+
+## Rules
+Define your own rules that make sense for your team, they may look something like this:
+  1. Safety first, do not go alone and do not enter rooms you shouldn't be in. Carry your phone and know who you need to contact from facilities or security if you get stuck somewhere!
+  2. Only Non-destructive solutions allowed
+  3. All solutions must be improvised (copying commercial concepts is fine)
+  4. The objective is to have fun and do some team building
+  5. Requests for actions such as walking through the door is allowed
+  6. Awards for most innovative/janky/accessible solution is optional
 
 ## Inspiration
   * https://www.youtube.com/shorts/fpU6XG1EoeI
