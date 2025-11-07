@@ -23,9 +23,11 @@ Things you might need
 - [ ] Wire coat hangers
 - [ ] Wire cutters
 - [ ] Pliers
+- [ ] Card
+- [ ] Plastic
 - [ ] Magnets
 - [ ] Tape
 - [ ] Wire
 - [ ] String
 - [ ] ???
-- [ ] Office supplies or other consumables found in the office
+- [ ] Office supplies or other consumables you can freely use in the office
