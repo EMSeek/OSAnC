@@ -7,7 +7,7 @@ Define your own rules that make sense for your team, they may look something lik
   2. Only Non-destructive solutions allowed
   3. All solutions must be improvised (copying commercial concepts is fine)
   4. The objective is to have fun and do some team building
-  5. Requests for actions such as walking through the door is allowed
+  5. Requests for passive actions, such as having someone walk through a door is allowed
   6. Awards for most innovative/janky/accessible solution is optional
 
 ## Inspiration
