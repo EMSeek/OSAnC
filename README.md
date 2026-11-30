@@ -1,5 +1,5 @@
-# OffSec Arts n Crafts (OSAnC)
-For some this is an annual event, where the team tackles one or more physical security challenges using improvised solutions. This lets the team to come together to get creative and have some fun. We set aside 2 hours, spending most of the time crafting solutions and then collectively attempting the challenges. We take photos of the doors/locks/barriers and then draw a subset for the team to attempt. The solutions can be done individually or collaboratively.
+# Offensive Security - Arts and Crafts (OSAnC)
+For my offensive security team, this is an annual event, where the team tackles one or more physical security challenges using improvised solutions. This lets the team come together to get creative and have some fun. We set aside 2 hours, spending most of the time crafting solutions and then collectively attempting the challenges. We take photos of the doors/locks/barriers and then draw a subset for the team to attempt. The solutions can be done individually or collaboratively.
 
 ## Rules
 Define your own rules that make sense for your team, they may look something like this:
